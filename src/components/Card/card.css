@@ -1,0 +1,49 @@
+.card {
+    max-width: 380px;
+    width: 90%;
+    height: 180px;
+    background-color: #04063d42;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 1px 1px 8px rgb(2, 0, 0),2px 2px 10px rgba(27, 3, 3, 0.267);
+    border-radius: 10px;
+   transition: all 0.6s;
+
+}
+.card:hover {
+     box-shadow: 2px 2px 8px rgb(21, 75, 119),2px 2px 10px rgba(27, 179, 171, 0.267);
+
+}
+.hovercard img {
+    width: 380px;
+    height: 100%;
+    filter: drop-shadow(2px, 2px , 10px , black);
+}
+.hovercard {
+    width: 380px;
+    height: 200px;
+    background :linear-gradient(to top,rgba(121 ,205, 220, 0.486),rgba(12, 17, 20, 0.495));
+    position: absolute;
+    bottom: 0;
+    transform: translateY(100%);
+    transition: all 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter:blur(7px) ;
+
+}
+.card h1{
+     background: linear-gradient(to right ,rgb(42, 198, 164),white);
+background-clip: text;
+color: transparent;
+}
+.card:hover .hovercard {
+    transform: translateY(0%); 
+}
